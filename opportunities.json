@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "تنظيم هاكاثون الابتكار",
+    "category": "تقني",
+    "description": "المساهمة في تنظيم هاكاثون الابتكار ودعم المشاركين خلال الفعالية.",
+    "location": "جامعة جدة",
+    "date": "2026-12-15",
+    "hours": 12,
+    "capacity": 25,
+    "availableSeats": 23,
+    "outdoor": false
+  },
+  {
+    "id": 2,
+    "title": "تنظيم هاكاثون الذكاء الاصطناعي",
+    "category": "تقني",
+    "description": "المشاركة في تنظيم فعالية تقنية تهتم بالذكاء الاصطناعي والابتكار.",
+    "location": "جامعة جدة",
+    "date": "2026-12-20",
+    "hours": 10,
+    "capacity": 20,
+    "availableSeats": 20,
+    "outdoor": false
+  },
+  {
+    "id": 3,
+    "title": "مبادرة ازرع في جامعتك",
+    "category": "بيئي",
+    "description": "المساهمة في زراعة الأشجار وتحسين المساحات الخضراء بالجامعة.",
+    "location": "جامعة جدة",
+    "date": "2026-12-22",
+    "hours": 5,
+    "capacity": 30,
+    "availableSeats": 30,
+    "outdoor": true
+  },
+  {
+    "id": 4,
+    "title": "التطوع في مؤتمر ومعرض الحج",
+    "category": "تنظيمي",
+    "description": "المساعدة في استقبال الزوار وتنظيم أجنحة المعرض.",
+    "location": "جدة",
+    "date": "2026-12-25",
+    "hours": 8,
+    "capacity": 40,
+    "availableSeats": 40,
+    "outdoor": false
+  },
+  {
+    "id": 5,
+    "title": "تنظيم فعالية قادة المستقبل",
+    "category": "تنظيمي",
+    "description": "المساهمة في تنظيم فعالية للاحتفاء بالخريجين ودعم الحضور.",
+    "location": "جامعة جدة",
+    "date": "2026-12-28",
+    "hours": 6,
+    "capacity": 20,
+    "availableSeats": 20,
+    "outdoor": false
+  },
+  {
+    "id": 6,
+    "title": "تجهيز السلال الغذائية",
+    "category": "اجتماعي",
+    "description": "المشاركة في تجهيز وترتيب السلال الغذائية للأسر المحتاجة.",
+    "location": "جدة",
+    "date": "2026-12-30",
+    "hours": 4,
+    "capacity": 25,
+    "availableSeats": 25,
+    "outdoor": false
+  },
+  {
+    "id": 7,
+    "title": "تنظيم معرض الكتاب",
+    "category": "ثقافي",
+    "description": "المساعدة في تنظيم أركان المعرض وإرشاد الزوار.",
+    "location": "جدة",
+    "date": "2027-01-03",
+    "hours": 7,
+    "capacity": 30,
+    "availableSeats": 30,
+    "outdoor": false
+  },
+  {
+    "id": 8,
+    "title": "حملة تنظيف الشاطئ",
+    "category": "بيئي",
+    "description": "المساهمة في تنظيف الشاطئ والمحافظة على البيئة البحرية.",
+    "location": "كورنيش جدة",
+    "date": "2027-01-05",
+    "hours": 3,
+    "capacity": 35,
+    "availableSeats": 35,
+    "outdoor": true
+  }
+]

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسجيل في فرصة تطوعية</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    <img src="university-of-jeddah-logo.png" alt="شعار جامعة جدة" class="university-logo">
+                    <span class="brand-name">منصة التطوع</span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="القائمة">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="opportunities.html">فرص التطوع</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#about">عن المنصة</a>
+                        </li>
+                    </ul>
+
+                    <a href="opportunities.html" class="btn btn-outline-main">استكشف الفرص</a>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+<main class="container">
+    <div class="registration-card">
+        <h2>نموذج التسجيل التطوعي</h2>
+        <p class="text-center text-muted" id="opportunityTitle">جاري تحميل بيانات الفرصة...</p>
+        <form id="registrationForm" novalidate><p class="small text-muted">نستخدم الاسم والبريد فقط للتسجيل التجريبي. يرجى استخدام بيانات وهمية.</p>
+            <div class="mb-3">
+                <label class="form-label" for="name">الاسم الكامل</label>
+                <input type="text" class="form-control" id="name" required minlength="2" maxlength="100" placeholder="أدخل اسمك الكامل">
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="email">البريد الإلكتروني</label>
+                <input type="email" class="form-control" id="email" required maxlength="254" placeholder="example@email.com">
+            </div>
+            <button type="submit" class="main-btn w-100" id="submitBtn" disabled>إرسال التسجيل</button>
+        </form>
+        <div id="message" role="status" aria-live="polite"></div>
+        <p class="text-muted text-center mt-3" id="seatsInfo"></p>
+        <a href="opportunities.html" class="btn btn-outline-secondary w-100 mt-2">العودة إلى الفرص</a>
+    </div>
+</main><footer class="footer">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+                    <div class="footer-brand">
+                        <img src="university-of-jeddah-logo.png" alt="شعار جامعة جدة" class="footer-logo">
+                        <div>
+                            <h5>منصة التطوع - جامعة جدة</h5>
+                            <p>مشروع مقرر تصميم وتطبيقات الويب</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 footer-links">
+                    <a href="index.html">الرئيسية</a>
+                    <a href="opportunities.html">فرص التطوع</a>
+                    <a href="index.html#about">عن المنصة</a>
+                </div>
+
+            </div>
+
+            <p class="footer-note">
+                الفرص والتواريخ والمعلومات المعروضة تجريبية لأغراض أكاديمية،
+                وأسماء الجهات المذكورة لا تعني ارتباطًا رسميًا بها.
+            </p>
+
+        </div>
+    </footer><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="script.js"></script></body></html>

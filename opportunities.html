@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرص التطوع | منصة التطوع</title>
+
+    <!-- Bootstrap RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Our CSS (after Bootstrap) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    <img src="university-of-jeddah-logo.png" alt="شعار جامعة جدة" class="university-logo">
+                    <span class="brand-name">منصة التطوع</span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="القائمة">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="opportunities.html">فرص التطوع</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#about">عن المنصة</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="opportunities-header">
+            <div class="container">
+                <h1>اكتشف فرص التطوع</h1>
+                <p>
+                    اكتشف الفرص التطوعية المتاحة وكن جزءًا من مجتمع
+                    يساهم في إحداث أثر إيجابي
+                </p>
+            </div>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="search-container">
+            <div class="search-box">
+
+                <label for="searchInput" class="visually-hidden">ابحث عن فرصة تطوعية</label>
+                <input type="text" id="searchInput" placeholder="ابحث عن فرصة تطوعية...">
+
+                <label for="categoryFilter" class="visually-hidden">تصفية الفرص حسب التصنيف</label>
+                <select id="categoryFilter">
+                    <option value="all">جميع التصنيفات</option>
+                    <option value="تقني">تقني</option>
+                    <option value="بيئي">بيئي</option>
+                    <option value="تنظيمي">تنظيمي</option>
+                    <option value="اجتماعي">اجتماعي</option>
+                    <option value="ثقافي">ثقافي</option>
+                </select>
+
+            </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="all-opportunities">
+            <div class="container">
+
+                <h2 class="section-heading">الفرص التطوعية المتاحة</h2>
+
+                <div class="row g-4" id="opportunitiesContainer"></div>
+<div id="listStatus" role="status" aria-live="polite"></div>
+<button id="retryList" class="btn btn-outline-main" hidden>إعادة المحاولة</button>
+
+
+                <div class="no-results" id="noResults" role="status">
+                    لا توجد فرص تطوعية مطابقة لبحثك.
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+                    <div class="footer-brand">
+                        <img src="university-of-jeddah-logo.png" alt="شعار جامعة جدة" class="footer-logo">
+                        <div>
+                            <h5>منصة التطوع - جامعة جدة</h5>
+                            <p>مشروع مقرر تصميم وتطبيقات الويب</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 footer-links">
+                    <a href="index.html">الرئيسية</a>
+                    <a href="opportunities.html">فرص التطوع</a>
+                    <a href="index.html#about">عن المنصة</a>
+                </div>
+
+            </div>
+
+            <p class="footer-note">
+                الفرص والتواريخ والمعلومات المعروضة تجريبية لأغراض أكاديمية،
+                وأسماء الجهات المذكورة لا تعني ارتباطًا رسميًا بها.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

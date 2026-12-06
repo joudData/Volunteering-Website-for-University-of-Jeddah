@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "joud",
+    "email": "joud2@gmail.com",
+    "opportunityId": 1,
+    "registeredAt": "2026-12-04T21:10:06.163Z"
+  },
+  {
+    "id": 2,
+    "name": "jjj",
+    "email": "jjj@gmail.com",
+    "opportunityId": 1,
+    "registeredAt": "2026-12-04T21:10:21.741Z"
+  }
+]
